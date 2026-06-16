@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body bgcolor="pink">
+
+    <form align="center">
+        
+        <h2><u>Student Registration Form</u></h2>
+        <br>
+
+        <table align="center" cellpadding="5" cellspacing="5">
+            
+            <tr>
+                <td align="left"><label><b>Roll no. :</b></label></td>
+                <td align="left"><input type="text" size="50"></td>
+            </tr>
+
+            <tr>
+                <td align="left"><label><b>Student name :</b></label></td>
+                <td align="left">
+                    <input type="text" placeholder="First Name" size="21"> - 
+                    <input type="text" placeholder="Last Name" size="22">
+                </td>
+            </tr>
+
+            <tr>
+                <td align="left"><label><b>Father's name :</b></label></td>
+                <td align="left"><input type="text" size="50"></td>
+            </tr>
+
+            <tr>
+                <td align="left"><label><b>Date of birth :</b></label></td>
+                <td align="left">
+                    <input type="text" placeholder="Day" size="5"> - 
+                    <input type="text" placeholder="Month" size="6"> - 
+                    <input type="text" placeholder="Year" size="8"> 
+                    <i>(DD-MM-YYYY)</i>
+                </td>
+            </tr>
+
+            <tr>
+                <td align="left"><label><b>Mobile no. :</b></label></td>
+                <td align="left">
+                    <input type="text" value="+91" size="3"> - 
+                    <input type="tel" size="41">
+                </td>
+            </tr>
+
+            <tr>
+                <td align="left"><label><b>Email id :</b></label></td>
+                <td align="left"><input type="email" size="50"></td>
+            </tr>
+
+            <tr>
+                <td align="left"><label><b>Password :</b></label></td>
+                <td align="left"><input type="password" size="50"></td>
+            </tr>
+
+            <tr>
+                <td align="left"><label><b>Gender :</b></label></td>
+                <td align="left">
+                    <input type="radio" name="gender" id="male"><label for="male">Male</label>
+                    <input type="radio" name="gender" id="female"><label for="female">Female</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td align="left"><label><b>Department :</b></label></td>
+                <td align="left">
+                    <input type="checkbox" id="cse"><label for="cse">CSE</label>
+                    <input type="checkbox" id="it"><label for="it">IT</label>
+                    <input type="checkbox" id="ece"><label for="ece">ECE</label>
+                    <input type="checkbox" id="civil"><label for="civil">Civil</label>
+                    <input type="checkbox" id="mech"><label for="mech">Mech</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td align="left"><label><b>Course :</b></label></td>
+                <td align="left">
+                    <select style="width: 365px;">
+                        <option value="">----------- Select Current Course's -----------</option>
+                        <option value="btech">B.Tech</option>
+                        <option value="mtech">M.Tech</option>
+                        <option value="bca">BCA</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td align="left"><label><b>Student photo :</b></label></td>
+                <td align="left"><input type="file"></td>
+            </tr>
+
+            <tr>
+                <td align="left"><label><b>City :</b></label></td>
+                <td align="left"><input type="text" size="50"></td>
+            </tr>
+
+            <tr>
+                <td align="left" valign="top"><label><b>Address :</b></label></td>
+                <td align="left">
+                    <textarea rows="5" cols="48"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" align="center">
+                    <br>
+                    <input type="submit" value="Register">
+                </td>
+            </tr>
+
+        </table>
+    </form>
+
+</body>
+</html>
